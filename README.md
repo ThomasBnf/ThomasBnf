@@ -2,7 +2,7 @@
 
 **Software Engineer · Fullstack TypeScript** · Paris, France
 
-Self-taught fullstack engineer with 4+ years of experience, product-minded with a front-end focus. I co-founded three B2B SaaS products and built each of them end to end.
+Self-taught fullstack engineer with 5 years of coding experience, product-minded with a front-end focus. I co-founded three B2B SaaS products and built each of them end to end.
 
 ## What I've built
 
