@@ -2,11 +2,11 @@
 
 **Software Engineer · Fullstack TypeScript** · Paris, France
 
-Self-taught fullstack engineer with 5 years of coding experience, product-minded with a front-end focus. I co-founded three B2B SaaS products and built each of them end to end.
+Self-taught fullstack engineer with 5 years of coding experience, product-minded with a front-end focus. I co-founded two B2B SaaS products, then worked as a Software Engineer at Eagr and Sendable.
 
 ## What I've built
 
-- **[Sendable](https://getsendable.io)** · Technical co-founder (2026 – present)  
+- **[Sendable](https://getsendable.io)** · Software Engineer (2026)  
   LinkedIn prospecting automation. I built the whole product: web app, Chrome extension, marketing site and MCP server. Around 30 paying customers three months after launch.
 - **[Eagr](https://eagr.ai)** · Software Engineer (2025 – 2026)  
   Real-time AI sales coaching. AI agents for call analysis (Gemini), meeting bots (Recall.ai), CRM integrations and a full front-end rebuild. Technical mentor for the junior developers.
