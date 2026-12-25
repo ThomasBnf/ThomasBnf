@@ -11,7 +11,7 @@ Self-taught fullstack engineer with 5 years of coding experience, product-minded
 - **[Eagr](https://eagr.ai)** · Software Engineer (2025 – 2026)  
   Real-time AI sales coaching. AI agents for call analysis (Gemini), meeting bots (Recall.ai), CRM integrations and a full front-end rebuild. Technical mentor for the junior developers.
 - **Conquest** · Technical Founder (2024 – 2025)  
-  CRM for online communities, built solo. Used by around 20 companies, including Ethereum, Gamma, Qonto, RSS.com and Zed.
+  CRM for online communities. Used by around 20 companies, including Ethereum, Gamma, Qonto, RSS.com and Zed.
 - **Supakit** · Technical Founder (2023 – 2024)  
   Maintenance management SaaS (CMMS) with real-time tickets.
 
